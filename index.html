@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi Saya</title>
+
+    <style>
+        :root{
+            --biru-utama:#158a96;
+            --biru-tua:#0f6f79;
+            --biru-muda:#e6f6f8;
+            --biru-soft:#cfeff3;
+            --biru-hover:#117681;
+            --text-dark:#0f172a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: var(--biru-muda);
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background: var(--biru-utama);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        nav h2 {
+            font-size: 18px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(21,138,150,0.15);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        header h1 {
+            color: var(--biru-utama);
+        }
+
+        .profil {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            margin-bottom: 25px;
+            background: var(--biru-muda);
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        .profil img {
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--biru-utama);
+        }
+
+        .deskripsi p {
+            margin-bottom: 8px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 25px;
+        }
+
+        section h2 {
+            margin-bottom: 10px;
+            color: var(--biru-tua);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        table, th, td {
+            border: 1px solid var(--biru-soft);
+        }
+
+        th {
+            background: var(--biru-soft);
+            color: var(--biru-tua);
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background: var(--biru-muda);
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid var(--biru-soft);
+        }
+
+        input:focus{
+            outline:none;
+            border-color: var(--biru-utama);
+        }
+
+        .radio-group,
+        .checkbox-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 12px;
+            background: var(--biru-utama);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+        button:hover {
+            background: var(--biru-hover);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: var(--biru-tua);
+        }
+
+        /* Tablet */
+        @media(max-width: 768px){
+            .profil{
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .grid{
+                grid-template-columns: 1fr;
+            }
+
+            nav{
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+        /* Mobile */
+        @media(max-width: 480px){
+            .container{
+                margin: 15px;
+                padding: 15px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<nav title="Menu Navigasi">
+    <h2>Profil Saya</h2>
+    <ul>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#biodata">Biodata</a></li>
+        <li><a href="#hobi">Hobi</a></li>
+        <li><a href="#formulir">Form</a></li>
+    </ul>
+</nav>
+
+<div class="container" id="utama">
+
+    <header>
+        <h1 class="judul">Profil Pribadi Saya</h1>
+    </header>
+
+    <section class="profil" id="profil">
+        <img src="fotoku napu square.jpeg" 
+             alt="Foto Profil Mahasiswa" 
+             width="150" 
+             height="150">
+
+        <div class="deskripsi">
+            <p><strong>Nama Lengkap:</strong> Ma'ruf Abdullah</p>
+            <p><strong>NIM:</strong> 246250025</p>
+            <p><strong>Hobi:</strong> Scroll Tiktok, Desain tipis-tipis</p>
+        </div>
+    </section>
+
+
+    <div class="grid">
+
+        <section id="biodata">
+            <h2>Biodata</h2>
+            <table>
+                <tr>
+                    <th>Nama</th>
+                    <td>Ma'ruf Abdullah</td>
+                </tr>
+                <tr>
+                    <th>Tanggal Lahir</th>
+                    <td>02 November 2005</td>
+                </tr>
+                <tr>
+                    <th>Alamat</th>
+                    <td>BTN Lasoani Bawah, Blok F6 No. 17, Palu, Sulawesi Tengah</td>
+                </tr>
+                <tr>
+                    <th>Email</th>
+                    <td>mruf.abdllh08@gmail.com</td>
+                </tr>
+            </table>
+        </section>
+
+
+        <section id="hobi">
+            <h2>Hobi & Aktivitas Favorit</h2>
+
+            <h4>Hobi (Unordered List)</h4>
+            <ul>
+                <li>Desain Grafis</li>
+                <li>Scroll Tiktok</li>
+                <li>Healing</li>
+            </ul>
+
+            <h4>Aktivitas (Ordered List)</h4>
+            <ol>
+                <li>Cari Konten</li>
+                <li>Menonton</li>
+                <li>Ba Maxim</li>
+            </ol>
+        </section>
+
+    </div>
+
+
+    <section id="formulir">
+        <h2>Formulir Kontak</h2>
+
+        <form>
+            <label>Nama</label>
+            <input type="text" placeholder="Masukkan Nama">
+
+            <label>Email</label>
+            <input type="email" placeholder="Masukkan Email">
+
+            <label>Jenis Kelamin</label>
+            <div class="radio-group">
+                <label><input type="radio" name="jk"> Laki-laki</label>
+                <label><input type="radio" name="jk"> Perempuan</label>
+            </div>
+
+            <label>Hobi</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox"> Desain</label>
+                <label><input type="checkbox"> Coding</label>
+                <label><input type="checkbox"> Editing</label>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+
+    <footer>
+        © 2026 Profil Pribadi Mahasiswa
+    </footer>
+
+</div>
+
+</body>
+</html>
